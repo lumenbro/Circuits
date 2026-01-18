@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Build artifacts (large, regenerable)
+build/
+
+# Keys - large binary files (regenerate with setup.sh)
+keys/*.zkey
+keys/*_soroban.json
+
+# PTAU files (download from ceremony)
+*.ptau
+
+# Test artifacts
+test/*.wtns
+test/*.json
+!test/*.test.js
+
+# OS files
+.DS_Store
+Thumbs.db

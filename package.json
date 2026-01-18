@@ -1,0 +1,22 @@
+{
+  "name": "stellar-zk-l2-circuits",
+  "version": "0.1.0",
+  "description": "Circom circuits for Stellar ZK L2 settlement",
+  "private": true,
+  "scripts": {
+    "compile": "./scripts/compile.sh",
+    "setup": "./scripts/setup.sh",
+    "test": "./scripts/test.sh",
+    "clean": "rm -rf build keys node_modules"
+  },
+  "dependencies": {
+    "circomlib": "^2.0.5",
+    "circomlibjs": "^0.1.7"
+  },
+  "devDependencies": {
+    "snarkjs": "^0.7.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
